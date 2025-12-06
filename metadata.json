@@ -1,0 +1,5 @@
+{
+  "name": "Word Tree Accumulation",
+  "description": "A gamified Chinese vocabulary learning app where students collect apples by identifying correct character-pinyin pairs among floating bubbles.",
+  "requestFramePermissions": []
+}
